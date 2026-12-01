@@ -4,8 +4,8 @@ import numpy as np
 print("---1D SLICING---")
 arr=np.array([1,2,3,4,5])
 print("Original Array:",arr)
-print("Last Array:",arr[-1])
-print("First array:",arr[0])
+print("Last Array Element:",arr[-1])
+print("First array Elemnt:",arr[0])
 print("elements 1 to 3:",arr[1:4])
 print("Every other element:",arr[::2])
 

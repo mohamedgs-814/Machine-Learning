@@ -6,17 +6,17 @@ Data Cleaning= The processs of fic=xing/removing
                 ~75% of work with Oandas is data cleaning
 """
 
-df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\data_students.csv")
+df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\Refernce_files_for_testing\students_attendance.csv")
 
 print(df.to_string())
 
-df=df.drop(columns=["Roll_Number","Gender"])
+# df=df.drop(columns=["Roll_Number","Gender"])
 
-print(df.to_string())
+# print(df.to_string())
 
 #Suppose there are no values for specifc column in few rows 
 #To clean data i.e to remove the rows which do not have data for column
-df=df.dropna(subset=["Age"])        #drop not available dropna
+df=df.dropna(subset=["Name"])        #drop not available dropna
 
 print(df.to_string())
 

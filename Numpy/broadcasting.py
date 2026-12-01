@@ -10,7 +10,7 @@ print()
 
 
 #SHAPING RESHAPING CONCEPT
-print("Shaping COncept")
+print("Shaping Concept")
 array_02=np.array(([[1,2,3,4],[1,2,3,3]]))
 array_02=array_02*10
 
@@ -45,8 +45,8 @@ array_04=np.arange(1,13).reshape(4,3)
  [ 7  8  9]
  [10 11 12]]
  '''
-print("Mean of columns",array_04.mean(axis=0)) 
-print("Mean of Rows",array_04.mean(axis=1)) #This is 4 rows 1 column
+print("Mean of columns",array_04.mean(axis=0).shape) 
+print("Mean of Rows",array_04.mean(axis=1).shape) #This is 4 rows 1 column
 l=[
     [2.],
     [5.],

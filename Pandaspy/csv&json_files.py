@@ -1,14 +1,14 @@
 import pandas as pd
 
 print("\n---Working with CSV File---")
-df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\students_attendance.csv")
+df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\Refernce_files_for_testing\students_attendance.csv")
 print("\n---CSV Data into Pandas Data Frame---")
 print(df)   #Prints only first 5 and last 5 rows
 
 # print(df.to_string())    #Prints complete data frame
 
 print("\n---Working with Json FIle---")
-df=pd.read_json(r"D:\Python_AI\MACHINE LEARNING COURSE\students_attendance.json")
+df=pd.read_json(r"D:\Python_AI\MACHINE LEARNING COURSE\Refernce_files_for_testing\students_attendance.json")
 print("\n---Json Data into Pandas Data Frame---")
 print(df.to_string())
 print("Upper Block of df:\n",df.head(10))
@@ -18,7 +18,8 @@ print("Lower Block of df:\n",df.tail(10))
 #WHAT IF I NEEED ONLY A SPECIFIC COLUMN SUPPOSE IN STUDENT FILE I NEED ONLY NAME OF STUDENTS
 
 print("\n---Single Column---")
-print(df["Name"])
+print(df["Name"])   #Series
+print(df[["Name"]]) #DataFrame
 
 print("\n---Only Required Columns---")
 
@@ -33,7 +34,7 @@ print(df.iloc[0])
     #obviously no one is going to remember index of student rather than student name
         #So pass an argument index_col into dataframe
 print("\n---Updated Column name of indexing---")
-new_df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\students_attendance.csv",index_col="Name")
+new_df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\Refernce_files_for_testing\students_attendance.csv",index_col="Name")
 print(new_df)
 print(new_df.loc["Varun Rao"])
 print()

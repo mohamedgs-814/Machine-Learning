@@ -1,7 +1,8 @@
 import pandas as pd
 
-df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\students_raw.csv")
-
+df=pd.read_csv(r"../../Refernce_files_for_testing/students_raw.csv")
+df=df.dropna(subset={"hours_studied","attendance_pct","result"})
+print(df.info())
 
 print("---Question 2---")
 print("Shape:",df.shape)
@@ -30,3 +31,12 @@ print(type(df["previous_score"]).__name__)
 
 print("---Getting First Three Column of Data Frame with Student_id and name---")
 print(df.loc[0:3,["student_id","name"]])
+
+
+
+print("\n---Removing empty spaces and not required data from remarks---")
+mask=df.fillna({"remarks":"Filled"}) #Fill the row with filled word which is empty or Nan for remarks
+print(mask)
+# df=df.dropna(subset=["remarks"]) #Remove the row which had empty values for remarks column
+# print(df)
+print(mask.tail(5))

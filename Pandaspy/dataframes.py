@@ -14,7 +14,7 @@ print("\n---Loc property---")
 print("Element at index 0:\n",df.loc["Brother 1"])  #Give all the data of a
 print()
 print("Element at index 1:\n",df.iloc[1])   #Give all the data about person at index 1
-print("Loc by shiv:\n",df.loc[df["Character"]=="Good character",["Age","Name"]]),#Returns row in which caharcter =Good character with given columns age and name
+print("Loc by shiv:\n",df.loc[df["Name"]=="Ghouse",["Age"]]),#Returns row in which caharcter =Good character with given columns age 
 print()
 
 #ADDING A NEW COLUMN INTO DATAFRAME

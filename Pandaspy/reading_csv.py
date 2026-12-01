@@ -25,3 +25,4 @@ print(df_csv)
 
 #For loading data from dictionar
 df=pd.DataFrame(data)
+

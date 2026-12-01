@@ -1,0 +1,201 @@
+student_id,name,age,gender,attendance_percent,hours_studied,previous_exam_score,assignment_score,sleep_hours,extracurricular,internet_access,parent_education,result
+S1001,Anjali Pillai,20,Male,89.0,5.2,87.5,71.9,6.4,No,Yes,Post-Graduate,Pass
+S1002,Rohan Bhat,17,Female,78.1,1.6,75.3,60.0,5.5,Yes,Yes,High School,Pass
+S1003,Anjali Nair,17,Female,95.3,4.9,83.0,69.2,4.7,Yes,Yes,High School,Pass
+S1004,Rohan Rao,20,Female,89.1,5.4,66.7,75.1,6.7,No,No,Post-Graduate,Pass
+S1005,Priya Bhat,21,Male,88.9,3.0,75.9,76.3,5.7,No,No,Graduate,Pass
+S1006,Kavya Iyer,20,Female,85.2,5.1,61.4,56.2,6.7,No,Yes,High School,Pass
+S1007,Vivaan Nair,21,Female,100.0,2.3,58.8,50.0,5.0,Yes,Yes,High School,Fail
+S1008,Sneha Bhat,18,Female,75.3,7.1,48.9,91.8,6.0,Yes,Yes,Graduate,Pass
+S1009,Neha Naidu,19,Male,52.0,6.2,63.9,67.2,7.0,No,Yes,Graduate,Pass
+S1010,Aarav Nair,20,Female,98.9,4.6,63.4,48.9,7.2,Yes,Yes,Graduate,Pass
+S1011,Divya Bhat,19,Female,72.0,5.0,38.8,77.7,7.3,Yes,No,Post-Graduate,Fail
+S1012,Krishna Pillai,17,Male,79.4,0.5,45.5,69.0,5.3,Yes,Yes,Graduate,Fail
+S1013,Karthik Joshi,17,Female,95.0,2.7,54.8,43.4,7.7,No,Yes,High School,Fail
+S1014,Aarav Bhat,22,Female,57.2,3.3,77.2,71.0,5.9,No,Yes,Graduate,Pass
+S1015,Lakshmi Shetty,20,Male,61.7,1.9,60.4,75.8,7.5,No,Yes,Graduate,Fail
+S1016,Manish Singh,18,Female,57.2,5.3,56.4,77.2,6.8,No,Yes,High School,Pass
+S1017,Ananya Mehta,18,Male,67.7,8.2,70.8,86.9,5.3,Yes,Yes,High School,Pass
+S1018,Anjali Kumar,17,Female,83.7,2.3,53.2,44.5,6.5,Yes,Yes,Graduate,Fail
+S1019,Ananya Shetty,22,Female,84.8,3.0,51.8,72.0,7.2,No,No,Graduate,Fail
+S1020,Ishaan Shetty,17,Female,81.6,5.1,44.3,66.7,7.5,Yes,Yes,High School,Pass
+S1021,Amit Kumar,21,Male,59.6,7.2,60.2,68.2,6.6,Yes,Yes,Graduate,Pass
+S1022,Nikhil Patel,18,Female,48.0,1.2,30.9,76.5,8.5,Yes,No,Graduate,Fail
+S1023,Arjun Menon,19,Male,78.7,5.0,40.9,93.2,7.9,Yes,Yes,Graduate,Pass
+S1024,Sai Verma,18,Female,71.9,8.0,74.9,100.0,6.5,No,Yes,Graduate,Pass
+S1025,Sai Bhat,21,Female,84.0,1.4,55.8,83.5,7.6,No,Yes,Post-Graduate,Fail
+S1026,Reyansh Das,17,Male,87.1,2.2,26.1,63.8,8.9,Yes,No,Graduate,Fail
+S1027,Pooja Bhat,19,Male,79.8,3.7,54.1,73.7,9.0,No,Yes,High School,Pass
+S1028,Manish Patel,18,Male,87.9,3.8,72.8,80.1,5.4,No,No,Graduate,Pass
+S1029,Vikram Gupta,18,Female,81.0,6.2,79.6,75.2,5.8,No,Yes,Graduate,Pass
+S1030,Aarav Mehta,18,Male,84.9,5.2,76.9,73.4,8.4,No,Yes,High School,Pass
+S1031,Sai Joshi,22,Male,68.8,0.7,45.3,74.8,5.6,Yes,Yes,High School,Fail
+S1032,Pooja Das,19,Male,75.7,5.5,47.9,71.1,5.3,No,Yes,High School,Fail
+S1033,Karthik Nair,19,Male,80.6,3.4,39.0,56.9,6.3,Yes,Yes,Graduate,Fail
+S1034,Sneha Singh,19,Male,88.7,7.4,74.0,69.6,7.3,Yes,Yes,Graduate,Pass
+S1035,Aditya Das,22,Male,72.9,3.1,58.5,76.7,6.7,Yes,No,High School,Fail
+S1036,Arjun Joshi,19,Male,84.8,3.4,75.4,67.8,6.1,No,Yes,Post-Graduate,Pass
+S1037,Rohan Naidu,19,Female,74.5,5.5,76.8,77.1,6.1,Yes,Yes,Post-Graduate,Pass
+S1038,Lakshmi Bhat,18,Male,76.5,6.0,60.2,83.1,6.0,Yes,Yes,High School,Pass
+S1039,Diya Joshi,18,Female,88.8,5.7,45.1,66.8,5.8,No,Yes,Post-Graduate,Pass
+S1040,Sai Kumar,17,Female,52.1,0.5,36.0,73.3,9.0,Yes,Yes,High School,Fail
+S1041,Arjun Gupta,20,Female,61.1,5.1,59.7,76.9,7.1,Yes,Yes,Post-Graduate,Pass
+S1042,Vikram Shetty,17,Male,58.7,1.9,43.3,46.3,7.8,Yes,Yes,Post-Graduate,Fail
+S1043,Sneha Nair,18,Male,47.7,4.1,42.1,90.8,6.3,Yes,Yes,High School,Fail
+S1044,Saanvi Patel,18,Female,69.2,1.4,50.7,56.3,6.6,Yes,No,Graduate,Fail
+S1045,Lakshmi Verma,18,Female,87.7,5.7,56.0,47.6,6.0,Yes,No,Post-Graduate,Pass
+S1046,Vikram Kumar,21,Female,74.3,2.8,42.7,50.9,4.0,Yes,Yes,Post-Graduate,Fail
+S1047,Manish Iyer,20,Male,80.6,2.0,55.7,49.7,5.3,No,Yes,Post-Graduate,Fail
+S1048,Divya Gowda,22,Male,92.2,6.4,60.5,74.6,4.8,No,Yes,Graduate,Pass
+S1049,Lakshmi Gowda,19,Male,95.3,5.5,68.1,67.9,4.3,No,No,High School,Pass
+S1050,Aditya Reddy,22,Male,77.1,3.2,58.0,62.3,5.5,No,No,Post-Graduate,Fail
+S1051,Lakshmi Sharma,17,Female,95.6,7.9,54.6,86.1,8.3,No,No,Graduate,Pass
+S1052,Divya Joshi,20,Male,79.2,3.7,48.6,73.5,6.8,No,Yes,Graduate,Pass
+S1053,Kavya Menon,21,Male,67.1,4.2,76.5,74.1,8.2,No,Yes,Graduate,Pass
+S1054,Meera Sharma,20,Female,70.3,4.8,39.9,76.7,7.3,No,Yes,Graduate,Fail
+S1055,Meera Mehta,22,Female,58.8,2.7,17.0,75.6,7.7,No,Yes,High School,Fail
+S1056,Rohan Kulkarni,18,Male,66.5,5.1,29.6,39.6,5.8,No,Yes,Graduate,Fail
+S1057,Suresh Iyer,17,Male,73.3,3.3,53.9,62.1,7.4,No,Yes,High School,Fail
+S1058,Ananya Kulkarni,21,Female,88.4,4.0,59.0,36.3,7.6,Yes,No,Graduate,Fail
+S1059,Karthik Patel,17,Female,100.0,7.9,70.8,77.3,6.2,Yes,Yes,Post-Graduate,Pass
+S1060,Priya Sharma,21,Female,60.0,1.9,64.8,64.7,7.4,No,Yes,Graduate,Fail
+S1061,Neha Joshi,21,Female,83.1,0.5,15.0,77.7,7.4,No,No,Graduate,Fail
+S1062,Aadhya Das,22,Female,64.5,7.3,69.6,93.4,6.2,Yes,Yes,High School,Pass
+S1063,Amit Nair,19,Male,84.2,9.8,98.6,83.6,5.6,No,Yes,Post-Graduate,Pass
+S1064,Priya Singh,22,Male,76.3,3.6,38.0,60.7,5.5,No,Yes,Graduate,Fail
+S1065,Aditya Kumar,18,Female,54.2,0.5,35.5,69.3,6.9,No,No,Graduate,Fail
+S1066,Saanvi Pillai,19,Male,90.1,4.2,48.2,61.5,7.2,Yes,Yes,High School,Pass
+S1067,Rahul Joshi,17,Male,70.1,3.7,40.6,68.4,5.9,Yes,Yes,High School,Fail
+S1068,Karthik Iyer,21,Male,71.1,3.9,49.9,83.6,6.8,No,Yes,Graduate,Pass
+S1069,Rohan Singh,21,Female,64.1,1.9,68.8,56.4,7.4,No,Yes,Post-Graduate,Fail
+S1070,Riya Sharma,21,Male,69.5,5.4,86.6,83.9,7.5,No,Yes,Graduate,Pass
+S1071,Reyansh Naidu,21,Male,83.6,5.7,57.7,82.6,8.5,No,Yes,High School,Pass
+S1072,Aditya Mehta,18,Male,75.5,1.4,76.8,49.5,8.2,No,Yes,Post-Graduate,Fail
+S1073,Lakshmi Rao,17,Male,82.3,6.0,63.9,87.6,5.7,Yes,Yes,Graduate,Pass
+S1074,Ishaan Nair,22,Female,82.7,8.7,97.8,88.9,8.7,Yes,Yes,Post-Graduate,Pass
+S1075,Ishaan Sharma,19,Male,95.2,5.4,62.7,73.3,6.2,Yes,Yes,High School,Pass
+S1076,Vikram Gowda,17,Female,73.5,3.7,56.7,57.0,7.9,No,Yes,Graduate,Pass
+S1077,Manish Sharma,22,Male,58.8,3.6,56.9,55.3,6.9,No,No,Post-Graduate,Fail
+S1078,Sai Mehta,22,Female,91.9,6.1,100.0,65.1,6.3,Yes,Yes,High School,Pass
+S1079,Nikhil Pillai,19,Female,73.7,0.9,59.1,70.9,4.8,No,Yes,Graduate,Fail
+S1080,Priya Rao,21,Female,92.5,5.3,52.7,57.3,6.6,Yes,No,Post-Graduate,Pass
+S1081,Divya Kulkarni,17,Female,83.0,3.9,71.7,75.4,5.1,Yes,Yes,High School,Pass
+S1082,Amit Joshi,17,Male,76.3,8.1,63.0,58.6,7.9,Yes,Yes,High School,Pass
+S1083,Pooja Verma,18,Female,82.5,4.3,51.0,66.5,8.5,Yes,Yes,Graduate,Pass
+S1084,Amit Pillai,20,Female,100.0,8.5,88.0,79.6,5.9,No,Yes,High School,Pass
+S1085,Rahul Sharma,17,Female,100.0,3.0,58.4,100.0,7.1,Yes,Yes,High School,Pass
+S1086,Priya Shetty,17,Female,78.9,5.7,66.0,51.7,6.0,No,No,Graduate,Fail
+S1087,Amit Singh,21,Female,80.1,5.2,60.7,93.5,6.1,No,Yes,Graduate,Pass
+S1088,Ishaan Bhat,21,Female,92.0,3.2,61.9,69.6,7.7,Yes,Yes,High School,Pass
+S1089,Lakshmi Iyer,21,Female,67.0,4.5,62.2,76.2,6.8,Yes,Yes,High School,Pass
+S1090,Rahul Gupta,21,Female,82.3,7.1,37.6,77.0,8.7,No,Yes,Post-Graduate,Pass
+S1091,Riya Menon,21,Male,77.7,3.8,65.8,75.3,6.3,Yes,Yes,Graduate,Pass
+S1092,Divya Mehta,20,Male,82.1,1.2,34.2,61.1,7.9,No,Yes,Post-Graduate,Fail
+S1093,Meera Nair,20,Male,67.2,4.1,33.0,91.0,6.9,Yes,Yes,Graduate,Fail
+S1094,Nikhil Mehta,22,Male,57.3,2.1,45.8,58.4,7.7,No,Yes,Post-Graduate,Fail
+S1095,Karthik Verma,19,Male,51.1,3.0,49.4,84.0,6.3,No,Yes,Graduate,Fail
+S1096,Priya Gowda,17,Male,63.5,3.9,42.9,59.1,6.7,Yes,Yes,High School,Fail
+S1097,Nikhil Nair,21,Male,72.0,0.9,58.5,61.9,6.7,Yes,Yes,Post-Graduate,Fail
+S1098,Meera Gupta,18,Male,74.2,1.2,27.2,47.3,5.9,No,Yes,Graduate,Fail
+S1099,Rahul Reddy,22,Female,100.0,6.1,61.1,80.0,7.5,Yes,Yes,High School,Pass
+S1100,Reyansh Patel,19,Female,92.4,3.9,50.3,90.5,7.5,Yes,Yes,High School,Fail
+S1101,Anjali Gowda,22,Female,65.5,0.5,42.8,60.8,7.5,Yes,Yes,Graduate,Fail
+S1102,Reyansh Joshi,17,Male,82.5,6.2,68.2,70.4,8.5,Yes,Yes,High School,Pass
+S1103,Sneha Shetty,20,Male,72.7,4.9,43.0,54.1,8.4,No,Yes,High School,Fail
+S1104,Amit Sharma,19,Female,74.3,3.0,63.6,63.6,6.4,No,Yes,High School,Pass
+S1105,Divya Shetty,19,Male,80.4,1.9,51.6,40.9,7.2,Yes,Yes,Graduate,Fail
+S1106,Anjali Rao,18,Female,86.0,6.4,36.9,60.1,6.1,No,No,Graduate,Pass
+S1107,Divya Singh,22,Male,73.6,5.1,29.5,74.6,6.8,Yes,Yes,Graduate,Fail
+S1108,Karthik Mehta,19,Male,91.8,9.7,76.2,100.0,6.1,Yes,Yes,High School,Pass
+S1109,Saanvi Gupta,22,Female,63.2,4.9,52.9,100.0,8.6,No,Yes,High School,Pass
+S1110,Ananya Das,19,Male,78.1,5.3,58.9,62.8,7.2,No,Yes,Graduate,Pass
+S1111,Suresh Reddy,17,Male,100.0,4.8,62.9,92.1,6.6,Yes,Yes,Graduate,Pass
+S1112,Saanvi Naidu,22,Female,80.9,6.2,67.1,77.1,8.1,Yes,No,Graduate,Pass
+S1113,Riya Joshi,18,Male,96.6,6.3,81.3,71.3,4.4,No,Yes,High School,Pass
+S1114,Meera Bhat,18,Female,79.2,7.0,49.1,81.5,4.6,No,Yes,High School,Pass
+S1115,Aditya Verma,22,Male,85.6,3.7,39.5,69.3,7.7,Yes,Yes,High School,Fail
+S1116,Amit Das,22,Male,77.3,3.6,38.8,69.9,6.9,Yes,Yes,Graduate,Fail
+S1117,Anjali Bhat,22,Female,75.8,3.5,58.9,61.9,7.1,No,Yes,Graduate,Pass
+S1118,Saanvi Nair,19,Male,67.9,5.8,78.6,51.6,5.3,Yes,Yes,Post-Graduate,Pass
+S1119,Reyansh Iyer,21,Female,83.6,7.7,62.2,53.2,6.8,Yes,Yes,Graduate,Pass
+S1120,Riya Gowda,18,Female,66.9,3.2,15.0,77.2,9.0,Yes,No,Graduate,Fail
+S1121,Riya Kumar,21,Female,86.7,3.9,32.4,64.6,7.7,Yes,Yes,Graduate,Fail
+S1122,Saanvi Kulkarni,20,Male,92.1,5.6,51.6,63.3,7.0,No,Yes,High School,Pass
+S1123,Saanvi Rao,17,Female,82.8,4.2,49.7,69.5,6.3,No,No,Graduate,Pass
+S1124,Krishna Mehta,19,Female,74.3,6.3,56.5,85.5,6.4,No,Yes,High School,Pass
+S1125,Riya Reddy,19,Female,83.9,0.5,47.8,64.7,4.5,No,Yes,Graduate,Fail
+S1126,Aadhya Pillai,18,Male,74.0,2.7,47.1,56.6,7.1,No,Yes,High School,Fail
+S1127,Riya Naidu,19,Female,90.2,3.3,72.6,86.0,7.7,Yes,Yes,Graduate,Pass
+S1128,Ishaan Gowda,20,Male,54.2,0.5,31.1,85.7,5.1,Yes,Yes,Post-Graduate,Fail
+S1129,Meera Kumar,17,Female,73.6,2.4,37.9,73.2,6.1,No,Yes,High School,Fail
+S1130,Sneha Gupta,17,Male,52.1,1.9,52.2,79.4,5.5,Yes,Yes,Graduate,Fail
+S1131,Lakshmi Singh,21,Female,58.6,3.5,28.1,86.6,5.7,No,Yes,Graduate,Fail
+S1132,Anjali Iyer,19,Female,95.7,7.3,75.8,92.6,6.9,No,Yes,High School,Pass
+S1133,Kavya Nair,20,Male,89.6,4.4,61.6,79.0,4.5,Yes,Yes,Graduate,Pass
+S1134,Kavya Das,20,Female,68.6,2.2,47.0,74.4,7.5,No,Yes,Graduate,Fail
+S1135,Neha Verma,20,Female,58.5,3.8,75.8,76.4,7.6,Yes,No,Post-Graduate,Pass
+S1136,Aditya Gowda,19,Male,39.5,5.4,43.7,55.3,6.5,Yes,Yes,Post-Graduate,Pass
+S1137,Anjali Patel,19,Male,70.9,2.3,80.9,76.1,4.1,No,Yes,High School,Fail
+S1138,Rohan Sharma,21,Female,100.0,3.3,55.4,47.3,5.7,Yes,Yes,Graduate,Fail
+S1139,Vivaan Patel,22,Male,83.7,5.8,43.9,60.7,8.2,No,Yes,Graduate,Pass
+S1140,Krishna Reddy,18,Male,70.7,3.8,55.5,88.2,4.0,No,Yes,High School,Fail
+S1141,Manish Reddy,21,Female,84.0,6.0,47.6,85.6,6.4,No,Yes,High School,Pass
+S1142,Amit Gupta,22,Male,57.7,3.9,40.9,91.1,5.5,Yes,Yes,Post-Graduate,Fail
+S1143,Aarav Naidu,17,Female,74.1,5.8,67.1,68.5,7.7,Yes,No,High School,Pass
+S1144,Aadhya Kulkarni,21,Male,79.3,2.5,60.6,48.7,6.1,Yes,Yes,Graduate,Fail
+S1145,Karthik Kulkarni,19,Female,76.9,4.4,48.1,66.2,7.2,Yes,Yes,Post-Graduate,Fail
+S1146,Divya Iyer,22,Male,88.3,4.4,74.6,71.3,7.4,No,No,High School,Pass
+S1147,Aadhya Rao,20,Female,82.5,2.2,69.4,66.6,8.8,Yes,No,Graduate,Pass
+S1148,Aadhya Iyer,22,Female,86.7,1.6,72.6,81.2,6.6,Yes,Yes,Post-Graduate,Pass
+S1149,Pooja Nair,17,Male,69.1,5.6,67.5,66.8,7.2,No,Yes,Graduate,Pass
+S1150,Ananya Singh,17,Male,89.7,4.1,79.6,74.5,5.2,Yes,Yes,High School,Pass
+S1151,Ananya Naidu,22,Female,99.2,3.1,29.8,52.4,8.1,Yes,Yes,High School,Fail
+S1152,Ananya Sharma,20,Female,65.4,3.9,48.9,75.6,6.0,Yes,Yes,Post-Graduate,Pass
+S1153,Nikhil Bhat,20,Female,66.5,6.4,48.4,73.8,6.2,No,No,High School,Pass
+S1154,Sai Kulkarni,18,Male,95.4,0.5,51.3,50.8,6.8,No,No,Graduate,Fail
+S1155,Vivaan Reddy,18,Female,75.5,1.4,39.6,60.3,5.1,Yes,Yes,High School,Fail
+S1156,Arjun Das,21,Female,96.2,3.2,55.2,64.6,7.1,No,Yes,Graduate,Pass
+S1157,Divya Gupta,18,Male,72.2,7.2,93.2,71.3,7.9,No,No,Post-Graduate,Pass
+S1158,Nikhil Rao,20,Male,96.9,5.6,62.5,98.8,7.1,No,No,Graduate,Pass
+S1159,Vivaan Iyer,18,Male,79.7,6.1,69.3,71.7,5.1,Yes,Yes,Post-Graduate,Pass
+S1160,Arjun Reddy,18,Female,81.4,2.3,48.6,61.9,6.7,Yes,Yes,High School,Fail
+S1161,Lakshmi Kulkarni,17,Male,98.3,2.9,58.4,35.3,7.6,No,No,Graduate,Pass
+S1162,Rohan Verma,22,Male,73.3,5.3,59.6,58.2,4.7,Yes,Yes,Post-Graduate,Pass
+S1163,Aditya Bhat,22,Female,65.8,4.3,61.7,65.7,5.6,No,Yes,Graduate,Fail
+S1164,Meera Joshi,17,Male,72.2,5.4,77.0,61.5,7.8,No,No,High School,Fail
+S1165,Nikhil Naidu,19,Female,83.9,4.3,83.3,90.3,7.1,Yes,No,Post-Graduate,Pass
+S1166,Amit Kulkarni,20,Female,57.6,4.4,58.3,67.3,7.3,No,No,Graduate,Fail
+S1167,Aarav Shetty,19,Female,86.3,5.1,70.3,90.5,8.8,No,Yes,Graduate,Pass
+S1168,Vikram Menon,21,Female,71.0,5.8,43.2,73.5,7.3,No,Yes,Post-Graduate,Pass
+S1169,Manish Naidu,18,Female,92.9,6.6,66.0,74.8,7.5,Yes,Yes,High School,Pass
+S1170,Nikhil Joshi,17,Female,46.9,0.5,53.9,60.7,9.0,No,Yes,High School,Fail
+S1171,Manish Bhat,19,Female,67.8,0.5,56.9,62.1,6.6,No,Yes,High School,Fail
+S1172,Rahul Iyer,20,Male,56.1,5.8,60.7,98.4,5.9,No,Yes,Graduate,Pass
+S1173,Nikhil Shetty,18,Male,67.3,6.6,75.5,39.4,7.3,No,Yes,High School,Pass
+S1174,Rahul Nair,21,Female,81.2,2.6,60.3,36.2,7.3,No,Yes,Graduate,Fail
+S1175,Diya Gupta,17,Male,75.7,0.7,64.1,54.3,6.2,Yes,Yes,High School,Fail
+S1176,Aditya Shetty,17,Female,74.7,4.6,62.0,70.4,5.7,Yes,Yes,Graduate,Pass
+S1177,Sneha Das,20,Female,75.9,6.3,57.6,84.0,9.0,Yes,Yes,High School,Pass
+S1178,Kavya Joshi,20,Female,80.6,8.2,74.7,84.5,7.2,No,Yes,Graduate,Pass
+S1179,Aditya Rao,18,Male,64.9,5.1,15.0,65.4,6.0,No,Yes,High School,Fail
+S1180,Suresh Gupta,18,Male,87.2,4.0,64.1,84.3,7.8,No,No,Graduate,Pass
+S1181,Ishaan Rao,17,Male,86.6,3.0,15.0,82.5,6.7,Yes,Yes,Graduate,Fail
+S1182,Reyansh Rao,20,Female,83.0,4.7,33.7,73.2,6.5,No,Yes,Graduate,Fail
+S1183,Meera Shetty,19,Female,85.2,4.1,65.0,83.6,7.4,No,Yes,Post-Graduate,Pass
+S1184,Aarav Gowda,17,Female,81.9,2.6,60.2,70.3,5.4,Yes,Yes,Graduate,Pass
+S1185,Sai Pillai,19,Female,100.0,9.3,59.4,71.2,7.2,No,Yes,High School,Pass
+S1186,Saanvi Shetty,22,Female,76.9,8.0,57.6,87.5,8.9,No,Yes,Post-Graduate,Pass
+S1187,Rohan Nair,18,Female,74.0,6.7,84.4,76.1,7.3,No,Yes,High School,Pass
+S1188,Aadhya Singh,22,Male,68.2,2.4,42.5,65.8,6.4,Yes,Yes,High School,Fail
+S1189,Priya Menon,18,Female,64.6,5.8,92.9,94.7,6.2,No,Yes,Graduate,Pass
+S1190,Ananya Nair,18,Male,61.8,5.3,57.1,34.8,6.3,No,Yes,High School,Pass
+S1191,Kavya Shetty,18,Female,66.4,5.0,63.3,49.7,6.5,No,Yes,High School,Pass
+S1192,Rohan Menon,18,Female,77.1,7.0,89.6,57.2,6.4,No,Yes,Graduate,Pass
+S1193,Aarav Pillai,17,Male,82.3,5.9,65.0,67.4,7.8,No,Yes,High School,Pass
+S1194,Aadhya Kumar,20,Female,78.7,6.0,47.6,69.2,4.9,Yes,No,Post-Graduate,Fail
+S1195,Kavya Kumar,19,Male,68.0,5.5,57.4,49.4,7.7,No,Yes,Post-Graduate,Fail
+S1196,Kavya Singh,21,Female,89.7,5.5,62.8,57.2,6.4,No,Yes,Graduate,Pass
+S1197,Aditya Joshi,19,Male,87.6,1.2,29.5,50.5,7.2,No,Yes,Graduate,Fail
+S1198,Aditya Kulkarni,19,Male,75.9,4.6,54.0,100.0,5.6,Yes,Yes,Graduate,Pass
+S1199,Manish Rao,19,Female,69.5,3.1,41.0,94.2,8.3,Yes,Yes,Post-Graduate,Pass
+S1200,Rohan Das,17,Male,85.1,2.2,66.4,59.2,8.2,No,No,High School,Pass

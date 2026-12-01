@@ -3,13 +3,13 @@ import pandas as pd
 #                    used to summarize and analyse data
 #                    Often udes with the groupvy() function
 
-df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\students_attendance.csv")
+df=pd.read_csv(r"D:\Python_AI\MACHINE LEARNING COURSE\Refernce_files_for_testing\students_attendance.csv")
 
 #I cannot get mean of column of which is alphabetical
 """print(df.mean()) Mean of data frame fails for data with alphabets"""
 
 
-
+print(df.head())
 #Aggregate function for whole database
 print("\nAggregate Function on Whole database\n")
 print("---Average of columns with numeric Values---")

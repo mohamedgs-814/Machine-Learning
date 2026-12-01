@@ -1,5 +1,5 @@
 Student_ID,Name,Total_Days,Days_Present,Marks,Hobby,Attendance_Percentage
-S001,Aarav Kulkarni,200,164,100,Badminton,82.0
+S001,,200,164,100,Badminton,82.0
 S002,Aarav Patel,200,198,72,Music,99.0
 S003,Aarav Rao,200,149,55,Dancing,74.5
 S004,Aditya Kulkarni,200,166,86,Singing,83.0

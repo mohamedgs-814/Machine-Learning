@@ -1,5 +1,6 @@
 import numpy as np
 
+
 #1d array
 [1,2,3,4]
 
