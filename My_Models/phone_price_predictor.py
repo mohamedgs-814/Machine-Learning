@@ -14,12 +14,13 @@ data=data.dropna().reset_index(drop=True)
 def map_data(data):
     data["has_bill"]=data["has_bill"].map({"yes":1,"no":0}).reset_index(drop=True)
     data["has_box"]=(data["has_box"].map({"yes":1,"no":0})).reset_index(drop=True)
+    data["condition"]=(data["condition"].map({"Excellent":4,"Good":3,"Fair":2,"Poor":1})).reset_index(drop=True)
 map_data(data)
-
+# print(data.to_string())
 
 "--------------------Differntiating data---------------------"
-numeric_col=["age_months","ram_gb","storage_gb"]
-category_col=["brand","condition"]
+numeric_col=["age_months","ram_gb","storage_gb","condition"]
+category_col=["brand"]
 binary_col=["has_box","has_bill"]
 
 
