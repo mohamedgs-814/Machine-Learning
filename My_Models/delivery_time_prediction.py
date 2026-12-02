@@ -1,6 +1,7 @@
 import pandas as pd
 from sklearn.linear_model import LinearRegression
 from sklearn.model_selection import train_test_split
+from sklearn.metrics import mean_absolute_error,r2_score
 import math
 print("---Delivery Time Predictor---")
 
@@ -8,7 +9,7 @@ print("---Delivery Time Predictor---")
 
 
 def load_model():
-    data=pd.read_csv("../../Refernce_files_for_testing/delivery_data.csv")
+    data=pd.read_csv("../Refernce_files_for_testing/delivery_data.csv")
     X=data[["distance_km","rain","items"]]
     y=data["delivery_time"]
     X_train,X_test,y_train,y_test=train_test_split(
@@ -19,17 +20,15 @@ def load_model():
 model,test_data,test_result,data=load_model()
 
 "Predicting test data"
-
-# distance=100
-# rain=0
-# items=3
-# test_data=pd.DataFrame([[distance,rain,items]],index=["distance_km","rain","items"])
-
 prediction=list(map(lambda x:math.ceil(x),model.predict(test_data)))
-# print(prediction)
-# print(test_result)
-is_accurate=(prediction==test_result).sum()
+
+"Calculating Accuracy of Model"
+mean_abs_err=mean_absolute_error(test_result,prediction)
+r2=r2_score(test_result,prediction)
 prediction=prediction[0]
 
 print(f"Your Order will be in:{round(prediction,2)} min")
 # print(f"Accuracy by Model:{(is_accurate/len(data)*100):.1f} %")
+print(f"Mean Absolute Error:{mean_abs_err}")
+print(f"Accuracy:{r2*100}")
+
